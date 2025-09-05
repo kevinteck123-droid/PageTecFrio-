@@ -1,0 +1,506 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tecnifrío - Especialistas en aire acondicionado automotriz y repuestos de refrigeración vehicular en Yopal y Sogamoso">
+    <title>Tecnifrío | Aire Acondicionado Automotriz</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        .hero-gradient {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px -5px rgba(59, 130, 246, 0.4);
+        }
+        .testimonial-card {
+            background: linear-gradient(145deg, #ffffff 0%, #f8fafc 100%);
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Header/Navigation -->
+    <header class="fixed w-full bg-white shadow-md z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center">
+                <i data-feather="droplet" class="text-blue-600 mr-2"></i>
+                <span class="text-xl font-bold text-blue-800">Tecnifrío</span>
+            </div>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#inicio" class="text-blue-800 hover:text-blue-600 font-medium">Inicio</a>
+                <a href="#servicios" class="text-blue-800 hover:text-blue-600 font-medium">Servicios</a>
+                <a href="#productos" class="text-blue-800 hover:text-blue-600 font-medium">Productos</a>
+                <a href="#nosotros" class="text-blue-800 hover:text-blue-600 font-medium">Nosotros</a>
+                <a href="#contacto" class="text-blue-800 hover:text-blue-600 font-medium">Contacto</a>
+            </nav>
+            <button class="md:hidden focus:outline-none" id="menu-toggle">
+                <i data-feather="menu" class="text-blue-800"></i>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="hidden md:hidden bg-white w-full py-4 px-4 shadow-lg" id="mobile-menu">
+            <div class="flex flex-col space-y-4">
+                <a href="#inicio" class="text-blue-800 hover:text-blue-600">Inicio</a>
+                <a href="#servicios" class="text-blue-800 hover:text-blue-600">Servicios</a>
+                <a href="#productos" class="text-blue-800 hover:text-blue-600">Productos</a>
+                <a href="#nosotros" class="text-blue-800 hover:text-blue-600">Nosotros</a>
+                <a href="#contacto" class="text-blue-800 hover:text-blue-600">Contacto</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero-gradient pt-24 pb-16 md:pt-32 md:pb-24 text-white">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-8 md:mb-0" data-aos="fade-right">
+                <h1 class="text-4xl md:text-5xl font-bold mb-4">Expertos en Refrigeración Automotriz</h1>
+                <p class="text-xl mb-6">Soluciones integrales para el aire acondicionado de tu vehículo en Yopal y Sogamoso.</p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="#contacto" class="bg-white text-blue-800 hover:bg-gray-100 font-bold py-3 px-6 rounded-lg text-center transition duration-300">
+                        Contactar Ahora
+                    </a>
+                    <a href="#servicios" class="border-2 border-white hover:bg-white hover:text-blue-800 font-bold py-3 px-6 rounded-lg text-center transition duration-300">
+                        Nuestros Servicios
+                    </a>
+                </div>
+            </div>
+            <div class="md:w-1/2" data-aos="fade-left">
+                <img src="http://static.photos/automotive/640x360/1" alt="Aire acondicionado automotriz" class="rounded-lg shadow-xl">
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="servicios" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12" data-aos="fade-up">
+                <h2 class="text-3xl font-bold text-blue-800 mb-4">Nuestros Servicios</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Ofrecemos soluciones profesionales para mantener tu aire acondicionado en óptimas condiciones.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="service-card bg-white rounded-lg shadow-md p-6 transition duration-300" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-blue-600 mb-4">
+                        <i data-feather="tool" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-blue-800 mb-3">Instalación</h3>
+                    <p class="text-gray-600">Instalación profesional de sistemas de aire acondicionado para todo tipo de vehículos.</p>
+                </div>
+                <div class="service-card bg-white rounded-lg shadow-md p-6 transition duration-300" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-blue-600 mb-4">
+                        <i data-feather="settings" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-blue-800 mb-3">Mantenimiento</h3>
+                    <p class="text-gray-600">Servicios de mantenimiento preventivo y correctivo para garantizar el óptimo funcionamiento.</p>
+                </div>
+                <div class="service-card bg-white rounded-lg shadow-md p-6 transition duration-300" data-aos="fade-up" data-aos-delay="300">
+                    <div class="text-blue-600 mb-4">
+                        <i data-feather="alert-circle" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-blue-800 mb-3">Reparación</h3>
+                    <p class="text-gray-600">Diagnóstico y reparación de fallas en sistemas de refrigeración automotriz.</p>
+                </div>
+                <div class="service-card bg-white rounded-lg shadow-md p-6 transition duration-300" data-aos="fade-up" data-aos-delay="400">
+                    <div class="text-blue-600 mb-4">
+                        <i data-feather="shopping-cart" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-blue-800 mb-3">Venta de Repuestos</h3>
+                    <p class="text-gray-600">Amplio catálogo de repuestos originales y de alta calidad para tu vehículo.</p>
+                </div>
+                <div class="service-card bg-white rounded-lg shadow-md p-6 transition duration-300" data-aos="fade-up" data-aos-delay="500">
+                    <div class="text-blue-600 mb-4">
+                        <i data-feather="check-circle" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-blue-800 mb-3">Recarga de Gas</h3>
+                    <p class="text-gray-600">Recarga profesional de gas refrigerante con equipos de última generación.</p>
+                </div>
+                <div class="service-card bg-white rounded-lg shadow-md p-6 transition duration-300" data-aos="fade-up" data-aos-delay="600">
+                    <div class="text-blue-600 mb-4">
+                        <i data-feather="shield" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-blue-800 mb-3">Garantía</h3>
+                    <p class="text-gray-600">Todos nuestros servicios cuentan con garantía por escrito para tu tranquilidad.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="productos" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12" data-aos="fade-up">
+                <h2 class="text-3xl font-bold text-blue-800 mb-4">Nuestros Productos</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Repuestos de alta calidad para el sistema de refrigeración de tu vehículo.</p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+                <div class="bg-white rounded-lg shadow-md overflow-hidden" data-aos="fade-up" data-aos-delay="100">
+                    <img src="http://static.photos/automotive/640x360/2" alt="Compresor" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-blue-800 mb-2">Compresores</h3>
+                        <p class="text-gray-600 mb-4">Compresores de aire acondicionado para diversas marcas y modelos.</p>
+                        <button class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded transition duration-300">
+                            Consultar Precio
+                        </button>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-md overflow-hidden" data-aos="fade-up" data-aos-delay="200">
+                    <img src="http://static.photos/automotive/640x360/3" alt="Condensador" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-blue-800 mb-2">Condensadores</h3>
+                        <p class="text-gray-600 mb-4">Condensadores de alta eficiencia para óptimo rendimiento.</p>
+                        <button class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded transition duration-300">
+                            Consultar Precio
+                        </button>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-md overflow-hidden" data-aos="fade-up" data-aos-delay="300">
+                    <img src="http://static.photos/automotive/640x360/4" alt="Evaporador" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-blue-800 mb-2">Evaporadores</h3>
+                        <p class="text-gray-600 mb-4">Evaporadores de diferentes capacidades para tu vehículo.</p>
+                        <button class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded transition duration-300">
+                            Consultar Precio
+                        </button>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-md overflow-hidden" data-aos="fade-up" data-aos-delay="400">
+                    <img src="http://static.photos/automotive/640x360/5" alt="Filtros" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-blue-800 mb-2">Filtros y Accesorios</h3>
+                        <p class="text-gray-600 mb-4">Filtros deshidratadores y accesorios para sistemas de refrigeración.</p>
+                        <button class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded transition duration-300">
+                            Consultar Precio
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="nosotros" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-8 md:mb-0" data-aos="fade-right">
+                    <img src="http://static.photos/workspace/640x360/1" alt="Taller Tecnifrío" class="rounded-lg shadow-xl">
+                </div>
+                <div class="md:w-1/2 md:pl-12" data-aos="fade-left">
+                    <h2 class="text-3xl font-bold text-blue-800 mb-6">Sobre Nosotros</h2>
+                    <p class="text-gray-600 mb-4">Tecnifrío es una empresa especializada en sistemas de aire acondicionado automotriz con más de 10 años de experiencia en el mercado.</p>
+                    <p class="text-gray-600 mb-6">Nuestro equipo de técnicos certificados está comprometido con brindar soluciones efectivas y duraderas para nuestros clientes en Yopal y Sogamoso.</p>
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <div class="text-blue-600 mr-4">
+                                <i data-feather="target" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-blue-800 mb-1">Misión</h3>
+                                <p class="text-gray-600">Proporcionar soluciones integrales en refrigeración automotriz con calidad, eficiencia y profesionalismo.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="text-blue-600 mr-4">
+                                <i data-feather="eye" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-blue-800 mb-1">Visión</h3>
+                                <p class="text-gray-600">Ser líderes en el mercado de refrigeración automotriz, reconocidos por nuestra excelencia técnica y servicio al cliente.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="text-blue-600 mr-4">
+                                <i data-feather="award" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-blue-800 mb-1">Valores</h3>
+                                <p class="text-gray-600">Honestidad, profesionalismo, calidad, responsabilidad y compromiso con nuestros clientes.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12" data-aos="fade-up">
+                <h2 class="text-3xl font-bold text-blue-800 mb-4">Testimonios</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Lo que nuestros clientes dicen sobre nosotros</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="testimonial-card rounded-lg shadow-md p-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 mr-4">
+                            <i data-feather="user" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-blue-800">Carlos Méndez</h4>
+                            <p class="text-gray-500 text-sm">Propietario de camión</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"Excelente servicio. Repararon el aire acondicionado de mi camión en tiempo récord y a un precio justo. Muy recomendados."</p>
+                    <div class="flex mt-4 text-yellow-400">
+                        <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                        <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                        <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                        <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                        <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                </div>
+                <div class="testimonial-card rounded-lg shadow-md p-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 mr-4">
+                            <i data-feather="user" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-blue-800">María Fernanda</h4>
+                            <p class="text-gray-500 text-sm">Dueña de automóvil</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"Instalaron aire acondicionado en mi carro y quedó perfecto. El trato fue muy profesional y el resultado superó mis expectativas."</p>
+                    <div class="flex mt-4 text-yellow-400">
+                        <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                        <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                        <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                        <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                        <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                </div>
+                <div class="testimonial-card rounded-lg shadow-md p-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 mr-4">
+                            <i data-feather="user" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-blue-800">Jorge Ramírez</h4>
+                            <p class="text-gray-500 text-sm">Flota de taxis</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"Llevo todos mis taxis a Tecnifrío. Su servicio de mantenimiento preventivo me ha ahorrado muchas reparaciones costosas."</p>
+                    <div class="flex mt-4 text-yellow-400">
+                        <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                        <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                        <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                        <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                        <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12" data-aos="fade-up">
+                <h2 class="text-3xl font-bold text-blue-800 mb-4">Contáctanos</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Estamos aquí para ayudarte con todas tus necesidades de refrigeración automotriz.</p>
+            </div>
+            <div class="flex flex-col lg:flex-row gap-12">
+                <div class="lg:w-1/2" data-aos="fade-right">
+                    <div class="bg-gray-50 rounded-lg p-6 shadow-md">
+                        <h3 class="text-xl font-bold text-blue-800 mb-6">Información de Contacto</h3>
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <div class="text-blue-600 mr-4">
+                                    <i data-feather="map-pin" class="w-6 h-6"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-blue-800 mb-1">Ubicaciones</h4>
+                                    <p class="text-gray-600">Yopal, Casanare - Carrera 23 #15-45</p>
+                                    <p class="text-gray-600">Sogamoso, Boyacá - Calle 12 #8-32</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="text-blue-600 mr-4">
+                                    <i data-feather="phone" class="w-6 h-6"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-blue-800 mb-1">Teléfonos</h4>
+                                    <a href="tel:+573213735921" class="text-gray-600 hover:text-blue-600 block">321 373 5921</a>
+                                    <a href="tel:+573123709352" class="text-gray-600 hover:text-blue-600 block">312 370 9352</a>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="text-blue-600 mr-4">
+                                    <i data-feather="mail" class="w-6 h-6"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-blue-800 mb-1">Correo Electrónico</h4>
+                                    <a href="mailto:contacto@tecnifrio.com" class="text-gray-600 hover:text-blue-600">contacto@tecnifrio.com</a>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="text-blue-600 mr-4">
+                                    <i data-feather="clock" class="w-6 h-6"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-blue-800 mb-1">Horario de Atención</h4>
+                                    <p class="text-gray-600">Lunes a Viernes: 8:00 AM - 6:00 PM</p>
+                                    <p class="text-gray-600">Sábados: 8:00 AM - 2:00 PM</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-8 grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="bg-gray-50 rounded-lg p-6 shadow-md" data-aos="fade-up" data-aos-delay="100">
+                            <h4 class="font-bold text-blue-800 mb-4">Yopal</h4>
+                            <div class="aspect-w-16 aspect-h-9">
+                                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3973.4567890123456!2d-72.3891234!3d5.3491234!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNcKwMjAnNTYuOCJOIDcywrAyMycxNS40Ilc!5e0!3m2!1sen!2sco!4v1234567890123!5m2!1sen!2sco" class="w-full h-48 rounded-lg" allowfullscreen="" loading="lazy"></iframe>
+                            </div>
+                        </div>
+                        <div class="bg-gray-50 rounded-lg p-6 shadow-md" data-aos="fade-up" data-aos-delay="200">
+                            <h4 class="font-bold text-blue-800 mb-4">Sogamoso</h4>
+                            <div class="aspect-w-16 aspect-h-9">
+                                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3973.4567890123456!2d-72.9345678!3d5.7123456!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNcKwNDInNDQuNSJOIDcywrA1NiczMi4wIlc!5e0!3m2!1sen!2sco!4v1234567890123!5m2!1sen!2sco" class="w-full h-48 rounded-lg" allowfullscreen="" loading="lazy"></iframe>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:w-1/2" data-aos="fade-left">
+                    <div class="bg-gray-50 rounded-lg p-8 shadow-md">
+                        <h3 class="text-xl font-bold text-blue-800 mb-6">Formulario de Contacto</h3>
+                        <form id="contact-form">
+                            <div class="mb-6">
+                                <label for="name" class="block text-gray-700 font-medium mb-2">Nombre Completo</label>
+                                <input type="text" id="name" name="name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" required>
+                            </div>
+                            <div class="mb-6">
+                                <label for="email" class="block text-gray-700 font-medium mb-2">Correo Electrónico</label>
+                                <input type="email" id="email" name="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" required>
+                            </div>
+                            <div class="mb-6">
+                                <label for="phone" class="block text-gray-700 font-medium mb-2">Teléfono</label>
+                                <input type="tel" id="phone" name="phone" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" required>
+                            </div>
+                            <div class="mb-6">
+                                <label for="service" class="block text-gray-700 font-medium mb-2">Servicio de Interés</label>
+                                <select id="service" name="service" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                                    <option value="instalacion">Instalación de Aire Acondicionado</option>
+                                    <option value="mantenimiento">Mantenimiento</option>
+                                    <option value="reparacion">Reparación</option>
+                                    <option value="repuestos">Venta de Repuestos</option>
+                                    <option value="otro">Otro</option>
+                                </select>
+                            </div>
+                            <div class="mb-6">
+                                <label for="message" class="block text-gray-700 font-medium mb-2">Mensaje</label>
+                                <textarea id="message" name="message" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" required></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-6 rounded-lg transition duration-300">
+                                Enviar Mensaje
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-16 hero-gradient text-white">
+        <div class="container mx-auto px-4 text-center" data-aos="fade-up">
+            <h2 class="text-3xl font-bold mb-6">¿Listo para mejorar el aire acondicionado de tu vehículo?</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">Contáctanos hoy mismo y recibe asesoría profesional sin costo.</p>
+            <a href="#contacto" class="inline-block bg-white text-blue-800 hover:bg-gray-100 font-bold py-3 px-8 rounded-lg text-center transition duration-300">
+                Solicitar Cotización
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-blue-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <i data-feather="droplet" class="text-blue-300 mr-2"></i>
+                        <span class="text-xl font-bold text-white">Tecnifrío</span>
+                    </div>
+                    <p class="text-blue-200">Especialistas en aire acondicionado automotriz y repuestos de refrigeración vehicular.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Enlaces Rápidos</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#inicio" class="text-blue-200 hover:text-white">Inicio</a></li>
+                        <li><a href="#servicios" class="text-blue-200 hover:text-white">Servicios</a></li>
+                        <li><a href="#productos" class="text-blue-200 hover:text-white">Productos</a></li>
+                        <li><a href="#nosotros" class="text-blue-200 hover:text-white">Sobre Nosotros</a></li>
+                        <li><a href="#contacto" class="text-blue-200 hover:text-white">Contacto</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Contacto</h4>
+                    <ul class="space-y-2">
+                        <li class="flex items-center">
+                            <i data-feather="phone" class="w-4 h-4 mr-2 text-blue-300"></i>
+                            <a href="tel:+573213735921" class="text-blue-200 hover:text-white">321 373 5921</a>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="phone" class="w-4 h-4 mr-2 text-blue-300"></i>
+                            <a href="tel:+573123709352" class="text-blue-200 hover:text-white">312 370 9352</a>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="mail" class="w-4 h-4 mr-2 text-blue-300"></i>
+                            <a href="mailto:contacto@tecnifrio.com" class="text-blue-200 hover:text-white">contacto@tecnifrio.com</a>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Redes Sociales</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-blue-200 hover:text-white">
+                            <i data-feather="facebook" class="w-6 h-6"></i>
+                        </a>
+                        <a href="#" class="text-blue-200 hover:text-white">
+                            <i data-feather="instagram" class="w-6 h-6"></i>
+                        </a>
+                        <a href="#" class="text-blue-200 hover:text-white">
+                            <i data-feather="twitter" class="w-6 h-6"></i>
+                        </a>
+                        <a href="#" class="text-blue-200 hover:text-white">
+                            <i data-feather="youtube" class="w-6 h-6"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-blue-800 mt-8 pt-8 text-center text-blue-300">
+                <p>&copy; 2023 Tecnifrío. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('menu-toggle').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Form submission
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Gracias por tu mensaje. Nos pondremos en contacto contigo pronto.');
+            this.reset();
+        });
+
+        // Initialize animations
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+
+        // Feather icons
+        feather.replace();
+    </script>
+</body>
+</html>
